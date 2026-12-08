@@ -1,0 +1,3 @@
+timestamp,asset,instrument_type,strike,trading_symbol,traded_price,traded_qty,aggressor_side,cumulative_vol,open_interest
+2026-12-08 10:39:47.057,CRUDEOIL,CE,9700.0,CRUDEOIL16DEC269700CE,8.7,100,BUY_AGGRESSOR,12200,11500
+2026-12-08 10:39:50.769,CRUDEOILM,FUT,0.0,CRUDEOILM18DEC26FUT,7546.0,70,BUY_AGGRESSOR,78120,236810
