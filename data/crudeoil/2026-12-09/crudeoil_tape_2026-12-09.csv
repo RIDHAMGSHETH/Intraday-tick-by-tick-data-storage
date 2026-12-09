@@ -1,0 +1,2 @@
+timestamp,asset,instrument_type,strike,trading_symbol,traded_price,traded_qty,aggressor_side,cumulative_vol,open_interest
+2026-12-09 09:30:54.585,CRUDEOILM,FUT,0.0,CRUDEOILM18DEC26FUT,7646.0,120,BUY_AGGRESSOR,24900,234160
